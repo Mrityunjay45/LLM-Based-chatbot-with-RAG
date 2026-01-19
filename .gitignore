@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# Data & embeddings
+data/processed/
+*.npy
+*.bin
+
+# HuggingFace cache
+.cache/
+models/
+
+# OS
+.DS_Store
